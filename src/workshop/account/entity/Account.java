@@ -48,8 +48,13 @@ public class Account {
 	}
 	//출금
 	public void withdraw(int amount) {
-		this.balance += amount;
+		this.balance -= amount;
 		
-				
+	//Object 부모 클래스가 상속해온 toString()메서드를 재정의(overriding)하기
+	}
+
+	@Override
+	public String toString() {
+		return "Account [custId=" + custId + ", acctId=" + acctId + ", balance=" + balance + "]";
 	}
 }
