@@ -1,11 +1,15 @@
 package workshop.account.control;
 
 import workshop.account.entity.Account;
+import workshop.account.exception.InsufficientBalanceException;
 
 public class AccountTest {
 	public static void main(String[] args) {
 		//Account 객체생성
 		System.out.println("Account 객체생성");
+		//try/catch 구문 선언
+		try {
+	
 		Account account = new Account();
 		//고객번호 "A1100", 계좌번호 "221-22-3477", 잔액 100000
 		
@@ -29,9 +33,12 @@ public class AccountTest {
 		*Account [custId=A2100, acctId=221-22-4577, balance=100000]
 		-Account의 toString()메서드가 호출된 것임
 		 */
-	
+	//withdraw() 호출
+		account2.withdraw(20000);
 		System.out.println(account2);
-	
+		} catch(InsufficientBalanceException e) {
+			System.err.println("Error 메시지" + e.getMessage() + " " + e.getCurrentBalance());
+		}
 		
 	}
 }
