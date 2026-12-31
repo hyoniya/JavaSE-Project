@@ -16,6 +16,9 @@ public class StudentTest {
 		try {
 			student1.setGrade(3);
 			System.out.println(student1.getName() + " / " + student1.getMajor() + " / " + student1.getGrade() + "학년");
+			//5학년으로 변경
+			System.out.println("5학년으로 변경");
+			student1.setGrade(5);
 		} catch (InvalidGradeException e) {
 			System.out.println(e.getMessage());
 		}
