@@ -15,8 +15,9 @@ public class StudentTest {
 		//학년정보 입력
 		try {
 			student1.setGrade(3);
+			System.out.println(student1.getName() + " / " + student1.getMajor() + " / " + student1.getGrade() + "학년");
 		} catch (InvalidGradeException e) {
-			System.out.println(e.getMessage());;
+			System.out.println(e.getMessage());
 		}
 		
 		
