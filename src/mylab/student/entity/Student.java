@@ -1,5 +1,8 @@
 package mylab.student.entity;
 
+//InvalidGradeException import
+import mylab.student.exception.InvalidGradeException;
+
 public class Student {
 	
 	//학번
@@ -33,11 +36,11 @@ public class Student {
 	public int getGrade() {
 		return grade;
 	}
-	public void setGrade(int grade) {
+	public void setGrade(int grade) throws InvalidGradeException{
 		if(grade >=1 && grade <=4) {
 		this.grade = grade;
 	} else {
-		System.out.println("학년은 1~4 사이의 값이어야 합니다.");
+		throw new InvalidGradeException("학년은 1~4 사이의 값이어야 합니다.");
 	}
   }
 }
