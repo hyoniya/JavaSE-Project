@@ -14,7 +14,7 @@ public class HelloWorld {
 		
 		System.out.println("이름 : " + args[1]);
 	}//main
-	git remote add origin https://github.com/hyoniya/JavaSE-Project.git
+
 	public static String checkGender(String ssn) {
 		String genderStr = null;
 		char gender = ssn.charAt(6);
